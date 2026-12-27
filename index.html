@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>صدقة جارية — حنان السيد العربي إبراهيم</title>
+  <title>صدقة جارية على روح أمي الغالية</title>
   <style>
     :root {
       --green: #0d3b2e;
@@ -22,10 +22,10 @@
       font-family: system-ui, -apple-system, "Segoe UI", Tahoma, Arial, sans-serif;
       background: var(--bg);
       color: var(--text);
-      line-height: 1.7;
+      line-height: 1.75;
     }
     .container {
-      max-width: 720px;
+      max-width: 740px;
       margin: 0 auto;
       padding: 16px;
     }
@@ -37,16 +37,44 @@
       text-align: center;
       box-shadow: 0 10px 30px rgba(13, 59, 46, 0.16);
     }
+    .top-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 8px 12px;
+      margin-bottom: 14px;
+    }
     .badge {
       display: inline-block;
       background: rgba(212, 175, 55, 0.16);
-      border: 1px solid rgba(212, 175, 55, 0.5);
+      border: 1px solid rgba(212, 175, 55, 0.55);
       color: var(--gold-soft);
       padding: 4px 14px;
       border-radius: 999px;
       font-size: 13px;
-      margin-bottom: 12px;
+      font-weight: 700;
     }
+    .credit {
+      display: inline-flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(212, 175, 55, 0.35);
+      color: var(--gold-soft);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      direction: ltr;
+    }
+    .credit a {
+      color: var(--gold);
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .credit a:hover { text-decoration: underline; }
     .title-top {
       font-size: 15px;
       color: var(--gold-soft);
@@ -72,7 +100,7 @@
       object-fit: cover;
       border-radius: 50%;
       display: block;
-      background: #eee;
+      background: #e9edea;
     }
     .dates {
       font-size: 14px;
@@ -114,7 +142,6 @@
       gap: 6px;
     }
     .btn-gold { background: var(--gold); color: var(--green-dark); }
-    .btn-green { background: var(--green); color: #fff; }
     .btn-outline {
       background: transparent;
       color: var(--green);
@@ -163,6 +190,12 @@
       padding: 6px 12px;
       font-weight: 700;
       cursor: pointer;
+      font-size: 13px;
+    }
+    .counter-btn.active-phrase {
+      background: var(--gold);
+      color: var(--green-dark);
+      border-color: var(--gold);
     }
     .tasbeeh-box {
       background: linear-gradient(160deg, var(--green), var(--green-dark));
@@ -183,18 +216,47 @@
       color: var(--muted);
       margin-top: 8px;
     }
+    .footer-wa {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 16px;
+      text-align: center;
+      margin-top: 14px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .footer-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+    .footer-wa a.wa-link {
+      color: var(--green);
+      font-weight: 700;
+      text-decoration: none;
+    }
   </style>
 </head>
 <body>
   <main class="container">
     <section class="hero">
-      <div class="badge">صدقة جارية  علي روح أمي الغاليه</div>
+      <div class="top-bar">
+        <div class="badge">صدقة جارية على روح أمي الغالية</div>
+        <div class="credit">
+          <span>designed by : ahmed hassan developer</span>
+          <a href="https://wa.me/201006114020" target="_blank" rel="noopener noreferrer">01006114020</a>
+        </div>
+      </div>
       <div class="title-top">المغفور لها بإذن الله :</div>
       <h1 class="name">حنان السيد العربي إبراهيم</h1>
       <div class="avatar-wrap">
-        <img id="motherPhoto" src="photo.jpg" alt="حنان السيد العربي إبراهيم" onerror="this.style.display='none';" />
+        <img id="memorialPhoto" src="photo.jpg" alt="حنان السيد العربي إبراهيم" onerror="this.style.display='none';" />
       </div>
-      <div class="dates">تاريخ الوفاة: 18 ديسمبر 2026 م — 9 رجب 1448 هـ </div>
+      <div class="dates">تاريخ الوفاة: 18 ديسمبر 2026 م — 8 رجب 1448 هـ (تقريبي)</div>
       <div class="hero-dua">
         اللهم ارحم والدتي حنان السيد العربي إبراهيم رحمة واسعة، واغفر لها، واجعل قبرها روضة من رياض الجنة، وأسكنها الفردوس الأعلى.
       </div>
@@ -215,7 +277,7 @@
     </section>
 
     <div class="tabs" role="tablist">
-      <button class="tab active" data-tab="duas" type="button">أدعية الفقيدة</button>
+      <button class="tab active" data-tab="duas" type="button">أدعية</button>
       <button class="tab" data-tab="morning" type="button">أذكار الصباح</button>
       <button class="tab" data-tab="evening" type="button">أذكار المساء</button>
     </div>
@@ -223,10 +285,15 @@
     <section class="card" id="contentBox"></section>
 
     <section class="tasbeeh-box">
-      <div class="item-actions" style="justify-content:center; margin-top:0;">
-        <button class="counter-btn" data-phrase="اللهم اغفر لها وارحمها" type="button">اللهم اغفر لها وارحمها</button>
+      <div class="item-actions" style="justify-content:center; margin-top:0;" id="tasbeehPhrases">
+        <button class="counter-btn active-phrase" data-phrase="اللهم اغفر لها وارحمها" type="button">اللهم اغفر لها وارحمها</button>
         <button class="counter-btn" data-phrase="سبحان الله وبحمده" type="button">سبحان الله وبحمده</button>
         <button class="counter-btn" data-phrase="أستغفر الله العظيم" type="button">أستغفر الله العظيم</button>
+        <button class="counter-btn" data-phrase="لا إله إلا الله وحده لا شريك له" type="button">لا إله إلا الله وحده لا شريك له</button>
+        <button class="counter-btn" data-phrase="سبحان الله العظيم" type="button">سبحان الله العظيم</button>
+        <button class="counter-btn" data-phrase="الحمد لله حمدًا كثيرًا طيبًا مباركًا فيه" type="button">الحمد لله حمدًا كثيرًا</button>
+        <button class="counter-btn" data-phrase="اللهم صل وسلم على نبينا محمد" type="button">اللهم صل وسلم على نبينا محمد</button>
+        <button class="counter-btn" data-phrase="لا حول ولا قوة إلا بالله" type="button">لا حول ولا قوة إلا بالله</button>
       </div>
       <div class="status" id="tasbeehPhrase" style="color:var(--gold-soft); font-size:16px; margin-top:12px;">اللهم اغفر لها وارحمها</div>
       <div class="tasbeeh-count" id="tasbeehCount">0</div>
@@ -235,24 +302,53 @@
         <button class="btn btn-outline" id="tasbeehReset" type="button" style="color:#fff; border-color:#fff;">تصفير العداد</button>
       </div>
     </section>
+
+    <footer class="footer-wa">
+      <div class="footer-actions">
+        <a class="btn btn-gold" id="shareWhatsappBtn" href="#" target="_blank" rel="noopener noreferrer">مشاركة الصدقة على واتساب</a>
+      </div>
+      <div>
+        تواصل واتساب: <a class="wa-link" href="https://wa.me/201006114020" target="_blank" rel="noopener noreferrer">01006114020</a>
+      </div>
+    </footer>
   </main>
 
   <script>
     const DATA = {
       duas: [
-        { text: "اللهم اغفر لـ (حنان السيد العربي إبراهيم) وارحمها، وعافها واعف عنها، وأكرم نزلها ووسع مدخلها، واغسلها بالماء والثلج والبرد.", target: 1 },
+        { text: "اللهم اغفر لـ (حنان السيد العربي إبراهيم) وارحمها، وعافها واعف عنها، وأكرم نزلها ووسع مدخلها واغسلها بالماء والثلج والبرد.", target: 1 },
         { text: "اللهم اجعل قبر (حنان السيد العربي إبراهيم) روضة من رياض الجنة، ولا تجعله حفرة من حفر النار.", target: 1 },
         { text: "اللهم أنزل الصبر والسكينة على قلوبنا لفراقها، واجمعنا بها في جنات النعيم.", target: 1 }
       ],
       morning: [
-        { text: "أصبحنا وأصبح الملك لله، والحمد لله، لا إله إلا الله وحده لا شريك له.", target: 1 },
+        { text: "أعوذ بالله من الشيطان الرجيم، وقراءة آية الكرسي وسور الإخلاص والفلق والناس (ثلاث مرات).", target: 3 },
+        { text: "أصبحنا وأصبح الملك لله، والحمد لله، لا إله إلا الله وحده لا شريك له، له الملك وله الحمد وهو على كل شيء قدير.", target: 1 },
         { text: "اللهم بك أصبحنا، وبك أمسينا، وبك نحيا، وبك نموت وإليك النشور.", target: 1 },
-        { text: "سبحان الله وبحمده: عدد خلقه، ورضا نفسه، وزنة عرشه، ومداد كلماته.", target: 3 }
+        { text: "اللهم أنت ربي لا إله إلا أنت، خلقتني وأنا عبدك، وأنا على عهدك ووعدك ما استطعت (سيد الاستغفار).", target: 1 },
+        { text: "اللهم إني أصبحت أشهدك وأشهد حملة عرشك وملائكتك وجميع خلقك أنك أنت الله لا إله إلا أنت.", target: 4 },
+        { text: "اللهم ما أصبح بي من نعمة أو بأحد من خلقك فمنك وحدك لا شريك لك، فلك الحمد ولك الشكر.", target: 1 },
+        { text: "اللهم عافني في بدني، اللهم عافني في سمعي، اللهم عافني في بصري، لا إله إلا أنت.", target: 3 },
+        { text: "حسبي الله لا إله إلا هو عليه توكلت وهو رب العرش العظيم.", target: 7 },
+        { text: "بسم الله الذي لا يضر مع اسمه شيء في الأرض ولا في السماء وهو السميع العليم.", target: 3 },
+        { text: "رضيت بالله ربًا، وبالإسلام دينًا، وبمحمد ﷺ نبيًا.", target: 3 },
+        { text: "يا حي يا قيوم برحمتك أستغيث أصلح لي شأني كله ولا تكلني إلى نفسي طرفة عين.", target: 1 },
+        { text: "سبحان الله وبحمده: عدد خلقه، ورضا نفسه، وزنة عرشه، ومداد كلماته.", target: 3 },
+        { text: "اللهم صل وسلم على نبينا محمد.", target: 10 }
       ],
       evening: [
-        { text: "أمسينا وأمسى الملك لله، والحمد لله، لا إله إلا الله وحده لا شريك له.", target: 1 },
+        { text: "أعوذ بالله من الشيطان الرجيم، وقراءة آية الكرسي وسور الإخلاص والفلق والناس (ثلاث مرات).", target: 3 },
+        { text: "أمسينا وأمسى الملك لله، والحمد لله، لا إله إلا الله وحده لا شريك له، له الملك وله الحمد وهو على كل شيء قدير.", target: 1 },
         { text: "اللهم بك أمسينا، وبك أصبحنا، وبك نحيا، وبك نموت وإليك المصير.", target: 1 },
-        { text: "أعوذ بكلمات الله التامات من شر ما خلق.", target: 3 }
+        { text: "اللهم أنت ربي لا إله إلا أنت، خلقتني وأنا عبدك، وأنا على عهدك ووعدك ما استطعت (سيد الاستغفار).", target: 1 },
+        { text: "اللهم إني أمسيت أشهدك وأشهد حملة عرشك وملائكتك وجميع خلقك أنك أنت الله لا إله إلا أنت.", target: 4 },
+        { text: "اللهم ما أمسى بي من نعمة أو بأحد من خلقك فمنك وحدك لا شريك لك، فلك الحمد ولك الشكر.", target: 1 },
+        { text: "اللهم عافني في بدني، اللهم عافني في سمعي، اللهم عافني في بصري، لا إله إلا أنت.", target: 3 },
+        { text: "حسبي الله لا إله إلا هو عليه توكلت وهو رب العرش العظيم.", target: 7 },
+        { text: "أعوذ بكلمات الله التامات من شر ما خلق.", target: 3 },
+        { text: "بسم الله الذي لا يضر مع اسمه شيء في الأرض ولا في السماء وهو السميع العليم.", target: 3 },
+        { text: "رضيت بالله ربًا، وبالإسلام دينًا، وبمحمد ﷺ نبيًا.", target: 3 },
+        { text: "يا حي يا قيوم برحمتك أستغيث أصلح لي شأني كله ولا تكلني إلى نفسي طرفة عين.", target: 1 },
+        { text: "اللهم صل وسلم على نبينا محمد.", target: 10 }
       ]
     };
 
@@ -264,12 +360,27 @@
     let currentTab = "duas";
     let streamIndex = 0;
     let isPlaying = false;
-    let tasbeehCount = 0;
+    let currentPhrase = "اللهم اغفر لها وارحمها";
+    const phraseCounts = {};
 
     const audio = document.getElementById("quranAudio");
     const radioBtn = document.getElementById("toggleRadioBtn");
     const radioStatus = document.getElementById("radioStatus");
     const contentBox = document.getElementById("contentBox");
+    const tasbeehPhraseEl = document.getElementById("tasbeehPhrase");
+    const tasbeehCountEl = document.getElementById("tasbeehCount");
+    const shareWhatsappBtn = document.getElementById("shareWhatsappBtn");
+
+    function setupWhatsappShare() {
+      const pageUrl = window.location.href && window.location.href.startsWith("http")
+        ? window.location.href
+        : "https://hassandevoooo-create.github.io/hanan-sadaqa/";
+      const message =
+        "صدقة جارية على روح والدتي (حنان السيد العربي إبراهيم)\n" +
+        "اللهم اغفر لها وارحمها، واجعل قبرها روضة من رياض الجنة، وأسكنها الفردوس الأعلى.\n" +
+        pageUrl;
+      shareWhatsappBtn.href = "https://wa.me/?text=" + encodeURIComponent(message);
+    }
 
     function renderTab() {
       const list = DATA[currentTab];
@@ -282,6 +393,11 @@
           </div>
         </div>
       `).join("");
+    }
+
+    function updateTasbeehDisplay() {
+      tasbeehPhraseEl.textContent = currentPhrase;
+      tasbeehCountEl.textContent = String(phraseCounts[currentPhrase] || 0);
     }
 
     document.querySelectorAll(".tab").forEach(btn => {
@@ -342,21 +458,28 @@
       }
     });
 
-    document.querySelectorAll(".tasbeeh-box [data-phrase]").forEach(btn => {
+    document.querySelectorAll("#tasbeehPhrases [data-phrase]").forEach(btn => {
       btn.addEventListener("click", () => {
-        document.getElementById("tasbeehPhrase").textContent = btn.dataset.phrase;
+        document.querySelectorAll("#tasbeehPhrases [data-phrase]").forEach(b => b.classList.remove("active-phrase"));
+        btn.classList.add("active-phrase");
+        currentPhrase = btn.dataset.phrase;
+        updateTasbeehDisplay();
       });
     });
+
     document.getElementById("tasbeehAdd").addEventListener("click", () => {
-      tasbeehCount += 1;
-      document.getElementById("tasbeehCount").textContent = String(tasbeehCount);
-    });
-    document.getElementById("tasbeehReset").addEventListener("click", () => {
-      tasbeehCount = 0;
-      document.getElementById("tasbeehCount").textContent = "0";
+      phraseCounts[currentPhrase] = (phraseCounts[currentPhrase] || 0) + 1;
+      updateTasbeehDisplay();
     });
 
+    document.getElementById("tasbeehReset").addEventListener("click", () => {
+      phraseCounts[currentPhrase] = 0;
+      updateTasbeehDisplay();
+    });
+
+    setupWhatsappShare();
     renderTab();
+    updateTasbeehDisplay();
   </script>
 </body>
 </html>
